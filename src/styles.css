@@ -1,0 +1,208 @@
+/* ===== RESET ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== COMMON CONTAINER ===== */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  font-weight: 600;
+}
+
+/* ===== PAGE BACKGROUNDS ===== */
+/* =========================
+   PREMIUM LOGIN DESIGN
+========================= */
+
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.login-container {
+  width: 380px;
+  padding: 45px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.login-container:hover {
+  transform: translateY(-5px);
+}
+
+.login-container h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 800;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.login-container input:focus {
+  box-shadow: 0 0 12px rgba(255,255,255,0.7);
+  transform: scale(1.02);
+}
+
+.login-container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(to right, #00f2fe, #4facfe);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.login-container button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   PREMIUM LIST PAGE
+========================= */
+
+.list-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+  padding: 60px 0;
+}
+
+.list-container {
+  width: 85%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.list-container h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 800;
+  color: #333;
+}
+
+.employee-card {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.employee-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.employee-card p {
+  margin: 6px 0;
+  font-weight: 600;
+  color: #444;
+}
+
+.salary-highlight {
+  color: #6a11cb;
+  font-weight: 800;
+}
+
+.graph-btn {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.graph-btn:hover {
+  transform: scale(1.05);
+}
+
+.details-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #f6d365, #fda085);
+  padding: 40px 0;
+}
+
+.photo-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #84fab0, #8fd3f4);
+  padding: 40px 0;
+}
+
+.graph-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  padding: 40px 0;
+}
+
+/* ===== BUTTON ===== */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: black;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== CARD ===== */
+.card {
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  font-weight: 600;
+}
